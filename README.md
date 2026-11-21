@@ -1,4 +1,4 @@
-👋 Hello, I’m CodeAt36!
+👋 Hello, I’m Ali!
 
 🐍 From Zero to Python Developer
 
